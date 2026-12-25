@@ -1,0 +1,98 @@
+.recipe-detail {
+    width: 100%;
+    max-height: 82vh;
+    overflow-y: auto;
+    padding: 10px;
+    color: var(--color-text);
+  }
+  
+  .recipe-detail-header {
+    margin-bottom: 22px;
+  }
+  
+  .recipe-detail-eyebrow {
+    color: var(--color-muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  
+  .recipe-detail-header h2 {
+    margin: 9px 0;
+    color: var(--color-forest);
+    font-size: 32px;
+  }
+  
+  .recipe-detail-header p {
+    color: var(--color-muted);
+    font-size: 13px;
+  }
+  
+  .recipe-detail-image {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 25px;
+  }
+  
+  .recipe-detail-section {
+    margin: 25px 0;
+  }
+  
+  .recipe-detail-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  
+  .recipe-detail-section h3 {
+    color: var(--color-forest);
+    font-size: 23px;
+    margin-bottom: 14px;
+  }
+  
+  .recipe-add-all-button {
+    padding: 12px 18px;
+    border: 0;
+    border-radius: 30px;
+    background: var(--color-forest);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  
+  .recipe-add-all-button:hover {
+    background: var(--color-forest-dark);
+  }
+  
+  .recipe-ingredient-list {
+    list-style: none;
+    display: grid;
+    gap: 9px;
+  }
+  
+  .recipe-ingredient-list li {
+    padding: 12px 15px;
+    background: var(--color-sage-light);
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  
+  .recipe-instructions {
+    white-space: pre-line;
+    line-height: 1.8;
+    font-size: 14px;
+  }
+  
+  .recipe-creator {
+    border-top: 1px solid var(--color-border);
+    padding-top: 15px;
+    margin-top: 25px;
+    color: var(--color-muted);
+    font-size: 12px;
+  }

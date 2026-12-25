@@ -6,6 +6,7 @@ import MainNavigation from "./components/MainNavigation";
 import axios from "axios";
 import AddFoodRecipe from "./pages/AddFoodRecipe";
 import EditRecipe from "./pages/EditRecipe";
+import Shop from "./pages/Shop";
 import API_URL from "./api";
 
 const getAllRecipes = async () => {
@@ -52,6 +53,7 @@ const router = createBrowserRouter([
       { path: "/favRecipe", element: <Home /> },
       { path: "/addRecipe", element: <AddFoodRecipe /> },
       { path: "/editRecipe/:id", element: <EditRecipe /> },
+      { path: "/shop", element: <Shop /> },
     ],
   },
 ]);

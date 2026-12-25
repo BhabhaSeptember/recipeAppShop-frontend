@@ -37,9 +37,13 @@ export default function Navbar() {
             <NavLink to="/">Home</NavLink>
           </li>
           <li>
+            <NavLink to="/shop">Shop</NavLink>
+          </li>
+          <li>
             {isLogin ? (
               // User not logged in → open modal
-              <button onClick={() => setIsOpen(true)} className="navItem">My Recipe's
+              <button onClick={() => setIsOpen(true)} className="navItem">
+                My Recipe's
               </button>
             ) : (
               // User logged in → navigate to /myRecipe
@@ -62,5 +66,4 @@ export default function Navbar() {
       )}
     </>
   );
-
 }
